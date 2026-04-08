@@ -1,0 +1,1700 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\bustrip\\searchresult.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\bustrip\\searchresult.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\bustrip\\searchresult.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\bustrip\\searchresult.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\easytripbdlmanagement\\bustripcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\easytripbdlmanagement\\bustripcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\home\\index.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\home\\index.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\shared\\_easytripbdlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\shared\\_easytripbdlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\wwwroot\\assets\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\wwwroot\\assets\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\easytripbdlmanagement\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\easytripbdlmanagement\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\wwwroot\\assets\\js\\clipboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\wwwroot\\assets\\js\\clipboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\drivermanagement\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\drivermanagement\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\driverviewmodel\\updateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\driverviewmodel\\updateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\driver\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\driver\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\terminalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\terminalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\driver\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\driver\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\driver\\getalldriver.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\driver\\getalldriver.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\driverviewmodel\\driverviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\driverviewmodel\\driverviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\buscompanymanagement\\buscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\buscompanymanagement\\buscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\bus\\getallseats.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\bus\\getallseats.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\busmanagement\\getallseatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\busmanagement\\getallseatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\bus\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\bus\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\bus\\getallbuses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\bus\\getallbuses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\bus\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\bus\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\busmanagement\\updatebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\busmanagement\\updatebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\busmanagement\\updatebuscompanyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\busmanagement\\updatebuscompanyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\busmanagement\\busviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\busmanagement\\busviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\busmanagement\\buscompanyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\busmanagement\\buscompanyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\buscompanymanagement\\buscompanycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\buscompanymanagement\\buscompanycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\buscompany\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\buscompany\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\buscompany\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\buscompany\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\buscompany\\getallcompany.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\buscompany\\getallcompany.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\routemanagement\\routecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\routemanagement\\routecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\admin\\successresetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\admin\\successresetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\admin\\emailverification.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\admin\\emailverification.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\admin\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\admin\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\admin\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\admin\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\boardingpointcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\boardingpointcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\routeviewmodel\\updateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\routeviewmodel\\updateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\route\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\route\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\route\\getallroute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\route\\getallroute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\routeviewmodel\\routeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\routeviewmodel\\routeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\route\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\route\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\boardingpoint\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\boardingpoint\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\boardingpoint\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\boardingpoint\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\terminalviewmodel\\updateboardingpointviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\terminalviewmodel\\updateboardingpointviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\terminalviewmodel\\boardingpointviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\terminalviewmodel\\boardingpointviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\boardingpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\boardingpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\terminalviewmodel\\terminalviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\terminalviewmodel\\terminalviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\terminalviewmodel\\terminalupdateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\terminalviewmodel\\terminalupdateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\boardingpoint\\getallboardingpoints.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\boardingpoint\\getallboardingpoints.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\wwwroot\\assets\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\wwwroot\\assets\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\wwwroot\\assets\\css\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\wwwroot\\assets\\css\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\wwwroot\\assets\\js\\theme-script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\wwwroot\\assets\\js\\theme-script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\terminal\\getallterminal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\terminal\\getallterminal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\terminal\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\terminal\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\terminal\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\terminal\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\city\\getallcities.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\city\\getallcities.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\travelschedules\\getalltraveltrips.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\travelschedules\\getalltraveltrips.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\usermanagement\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\usermanagement\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\travelschedulesmanagement\\tripstoppointscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\travelschedulesmanagement\\tripstoppointscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\bookingmanagement\\ticketbookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\bookingmanagement\\ticketbookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\controllers\\travelschedulesmanagement\\travelschedulescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\controllers\\travelschedulesmanagement\\travelschedulescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\city\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\city\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\cityviewmodel\\updateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\cityviewmodel\\updateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\cityviewmodel\\cityviewmodelcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\cityviewmodel\\cityviewmodelcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\city\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\city\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\ticketbooking\\getalltickets.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\ticketbooking\\getalltickets.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\ticketsbookingviewmodel\\ticketsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\ticketsbookingviewmodel\\ticketsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\route.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\route.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\userviewmodel\\usersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\userviewmodel\\usersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\bus\\generateseat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\bus\\generateseat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\tripstoppoints\\getallstoppoints.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\tripstoppoints\\getallstoppoints.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\tripviewmodel\\tripstoppointviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\tripviewmodel\\tripstoppointviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\tripstoppoints\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\tripstoppoints\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\travelschedules\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\travelschedules\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\tripboardingpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\tripboardingpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\travelschedules\\overview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\travelschedules\\overview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\tripviewmodel\\tripoverviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\tripviewmodel\\tripoverviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\tripviewmodel\\triproutebusdriverviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\tripviewmodel\\triproutebusdriverviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\travelschedules\\getalltraveltrips.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\travelschedules\\getalltraveltrips.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\busmanagement\\seatgeneationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\busmanagement\\seatgeneationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\buscompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\buscompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\adminviewmodel\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\adminviewmodel\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\error\\servererror.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\error\\servererror.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|d:\\personal folder\\asp.net core mvc projects\\bus_management_system\\bus_management_system\\models\\adminviewmodel\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{901417CD-72EA-480D-96DD-3E5598BDB21C}|Bus_Management_System\\Bus_Management_System.csproj|solutionrelative:bus_management_system\\models\\adminviewmodel\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SearchResult.cshtml.css",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BusTrip\\SearchResult.cshtml.css",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\BusTrip\\SearchResult.cshtml.css",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BusTrip\\SearchResult.cshtml.css",
+              "RelativeToolTip": "Bus_Management_System\\Views\\BusTrip\\SearchResult.cshtml.css",
+              "ViewState": "AgIAAEIEAAAAAAAAAAAAAFEEAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-08T09:31:53.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SearchResult.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BusTrip\\SearchResult.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\BusTrip\\SearchResult.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BusTrip\\SearchResult.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\BusTrip\\SearchResult.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAEwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T09:27:19.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BusTripController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\EasyTripBDlManagement\\BusTripController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\EasyTripBDlManagement\\BusTripController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\EasyTripBDlManagement\\BusTripController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\EasyTripBDlManagement\\BusTripController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:23:23.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\assets\\css\\site.css",
+              "RelativeDocumentMoniker": "Bus_Management_System\\wwwroot\\assets\\css\\site.css",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\assets\\css\\site.css",
+              "RelativeToolTip": "Bus_Management_System\\wwwroot\\assets\\css\\site.css",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAgwLYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-08T08:50:18.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml.css",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Home\\Index.cshtml.css",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Home\\Index.cshtml.css",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Home\\Index.cshtml.css",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Home\\Index.cshtml.css",
+              "ViewState": "AgIAAEABAAAAAAAAAAAgwFABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-08T08:19:50.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_EasyTripBDLayout.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Shared\\_EasyTripBDLayout.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Shared\\_EasyTripBDLayout.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Shared\\_EasyTripBDLayout.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Shared\\_EasyTripBDLayout.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T08:02:22.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T08:00:00.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\EasyTripBDlManagement\\HomeController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\EasyTripBDlManagement\\HomeController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\EasyTripBDlManagement\\HomeController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\EasyTripBDlManagement\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T07:48:30.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "clipboard.js",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\assets\\js\\clipboard.js",
+              "RelativeDocumentMoniker": "Bus_Management_System\\wwwroot\\assets\\js\\clipboard.js",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\assets\\js\\clipboard.js",
+              "RelativeToolTip": "Bus_Management_System\\wwwroot\\assets\\js\\clipboard.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-07T09:55:16.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T05:10:01.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T06:17:12.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetAllDriver.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Driver\\GetAllDriver.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Driver\\GetAllDriver.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Driver\\GetAllDriver.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Driver\\GetAllDriver.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAHkAAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T10:28:44.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DriverViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\DriverViewModel\\DriverViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\DriverViewModel\\DriverViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\DriverViewModel\\DriverViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\DriverViewModel\\DriverViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T10:43:21.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CityController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\CityController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\CityController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\CityController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\CityController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAmwCQAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:56:41.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Program.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Program.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Program.cs",
+              "RelativeToolTip": "Bus_Management_System\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAACgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:03:33.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DriverController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\DriverManagement\\DriverController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\DriverManagement\\DriverController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\DriverManagement\\DriverController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\DriverManagement\\DriverController.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAswIgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T10:25:01.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Driver\\Create.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Driver\\Create.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Driver\\Create.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Driver\\Create.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAEIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T10:41:11.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Driver\\Update.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Driver\\Update.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Driver\\Update.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Driver\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T10:20:02.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TerminalController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\TerminalController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\TerminalController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\TerminalController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\TerminalController.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAowLMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T09:47:43.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UpdateViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\DriverViewModel\\UpdateViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\DriverViewModel\\UpdateViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\DriverViewModel\\UpdateViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\DriverViewModel\\UpdateViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T10:24:01.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BusController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\BusCompanyManagement\\BusController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\BusCompanyManagement\\BusController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\BusCompanyManagement\\BusController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\BusCompanyManagement\\BusController.cs",
+              "ViewState": "AgIAAGEBAAAAAAAAAAAAALkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T04:53:27.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GetAllBuses.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Bus\\GetAllBuses.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Bus\\GetAllBuses.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Bus\\GetAllBuses.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Bus\\GetAllBuses.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T04:56:41.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateBusCompanyViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusManagement\\UpdateBusCompanyViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\BusManagement\\UpdateBusCompanyViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusManagement\\UpdateBusCompanyViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\BusManagement\\UpdateBusCompanyViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:28:23.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Bus\\Update.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Bus\\Update.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Bus\\Update.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Bus\\Update.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T04:56:29.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UpdateBus.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusManagement\\UpdateBus.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\BusManagement\\UpdateBus.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusManagement\\UpdateBus.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\BusManagement\\UpdateBus.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T05:06:08.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GetAllSeats.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Bus\\GetAllSeats.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Bus\\GetAllSeats.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Bus\\GetAllSeats.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Bus\\GetAllSeats.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T08:11:57.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GetAllSeatViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusManagement\\GetAllSeatViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\BusManagement\\GetAllSeatViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusManagement\\GetAllSeatViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\BusManagement\\GetAllSeatViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T08:51:02.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BusViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusManagement\\BusViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\BusManagement\\BusViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusManagement\\BusViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\BusManagement\\BusViewModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwCMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:00:17.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Bus.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Bus.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\Bus.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Bus.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\Bus.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:46:54.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Bus\\Create.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Bus\\Create.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Bus\\Create.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Bus\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T05:01:27.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BusCompanyViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusManagement\\BusCompanyViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\BusManagement\\BusCompanyViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusManagement\\BusCompanyViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\BusManagement\\BusCompanyViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:28:27.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BusCompanyController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\BusCompanyManagement\\BusCompanyController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\BusCompanyManagement\\BusCompanyController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\BusCompanyManagement\\BusCompanyController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\BusCompanyManagement\\BusCompanyController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAQwHMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:23:01.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BusCompany\\Update.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\BusCompany\\Update.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BusCompany\\Update.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\BusCompany\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T04:22:15.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "login.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Admin\\login.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Admin\\login.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Admin\\login.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Admin\\login.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T08:59:53.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RouteController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\RouteManagement\\RouteController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\RouteManagement\\RouteController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\RouteManagement\\RouteController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\RouteManagement\\RouteController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwNQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:03:30.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GetAllCompany.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BusCompany\\GetAllCompany.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\BusCompany\\GetAllCompany.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BusCompany\\GetAllCompany.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\BusCompany\\GetAllCompany.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAE0AAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T17:25:06.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BusCompany\\Create.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\BusCompany\\Create.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BusCompany\\Create.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\BusCompany\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T17:25:58.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "EmailVerification.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Admin\\EmailVerification.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Admin\\EmailVerification.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Admin\\EmailVerification.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Admin\\EmailVerification.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAEgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T17:09:37.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UpdateViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\RouteViewModel\\UpdateViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\RouteViewModel\\UpdateViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\RouteViewModel\\UpdateViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\RouteViewModel\\UpdateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T06:03:51.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "bootstrap-grid.css",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeDocumentMoniker": "Bus_Management_System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeToolTip": "Bus_Management_System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ViewState": "AgIAAF0FAAAAAAAAAAAvwGoFAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-05T08:26:34.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "bootstrap-utilities.css",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeDocumentMoniker": "Bus_Management_System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeToolTip": "Bus_Management_System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ViewState": "AgIAAE0CAAAAAAAAAAAvwFkCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-05T08:27:00.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SuccessResetPassword.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Admin\\SuccessResetPassword.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Admin\\SuccessResetPassword.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Admin\\SuccessResetPassword.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Admin\\SuccessResetPassword.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAC8AAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T08:44:02.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "bootstrap-utilities.min.css.map",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+              "RelativeDocumentMoniker": "Bus_Management_System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+              "RelativeToolTip": "Bus_Management_System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqkgAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-05T08:27:07.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Admin\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Admin\\ForgotPassword.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Admin\\ForgotPassword.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Admin\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAF4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T17:05:58.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAQwLMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T10:34:08.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "GetAllRoute.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Route\\GetAllRoute.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Route\\GetAllRoute.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Route\\GetAllRoute.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Route\\GetAllRoute.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAFAAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T13:06:17.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "BoardingPointController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\BoardingPointController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\BoardingPointController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\BoardingPointController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\BoardingPointController.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAcwIIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T06:52:34.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Admin\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Admin\\ResetPassword.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Admin\\ResetPassword.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Admin\\ResetPassword.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwDIAAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T17:09:21.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "RouteViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\RouteViewModel\\RouteViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\RouteViewModel\\RouteViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\RouteViewModel\\RouteViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\RouteViewModel\\RouteViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T05:01:53.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BoardingPoint\\Update.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\BoardingPoint\\Update.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BoardingPoint\\Update.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\BoardingPoint\\Update.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T04:55:13.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Route\\Update.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Route\\Update.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Route\\Update.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Route\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T06:02:45.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "UpdateBoardingpointViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TerminalViewModel\\UpdateBoardingpointViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\TerminalViewModel\\UpdateBoardingpointViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TerminalViewModel\\UpdateBoardingpointViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\TerminalViewModel\\UpdateBoardingpointViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T05:12:44.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "BoardingPointViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TerminalViewModel\\BoardingPointViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\TerminalViewModel\\BoardingPointViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TerminalViewModel\\BoardingPointViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\TerminalViewModel\\BoardingPointViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T08:08:08.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "BoardingPoint.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BoardingPoint.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\BoardingPoint.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BoardingPoint.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\BoardingPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T07:13:11.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Route\\Create.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Route\\Create.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Route\\Create.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Route\\Create.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAgwEoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T13:11:12.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "TerminalViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TerminalViewModel\\TerminalViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\TerminalViewModel\\TerminalViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TerminalViewModel\\TerminalViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\TerminalViewModel\\TerminalViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T14:09:37.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BoardingPoint\\Create.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\BoardingPoint\\Create.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BoardingPoint\\Create.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\BoardingPoint\\Create.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAEIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T07:25:10.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "TerminalUpdateViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TerminalViewModel\\TerminalUpdateViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\TerminalViewModel\\TerminalUpdateViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TerminalViewModel\\TerminalUpdateViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\TerminalViewModel\\TerminalUpdateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T09:58:37.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "GetAllBoardingPoints.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BoardingPoint\\GetAllBoardingPoints.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\BoardingPoint\\GetAllBoardingPoints.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\BoardingPoint\\GetAllBoardingPoints.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\BoardingPoint\\GetAllBoardingPoints.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAE8AAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T06:54:15.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\assets\\css\\style.css",
+              "RelativeDocumentMoniker": "Bus_Management_System\\wwwroot\\assets\\css\\style.css",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\assets\\css\\style.css",
+              "RelativeToolTip": "Bus_Management_System\\wwwroot\\assets\\css\\style.css",
+              "ViewState": "AgIAAEAGAAAAAAAAAAAhwDwGAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-03T16:08:20.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "theme-script.js",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\assets\\js\\theme-script.js",
+              "RelativeDocumentMoniker": "Bus_Management_System\\wwwroot\\assets\\js\\theme-script.js",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\assets\\js\\theme-script.js",
+              "RelativeToolTip": "Bus_Management_System\\wwwroot\\assets\\js\\theme-script.js",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAK4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-03T16:13:07.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\Admin.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Admin.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T08:59:09.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "bootstrap.min.css",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\assets\\css\\bootstrap.min.css",
+              "RelativeDocumentMoniker": "Bus_Management_System\\wwwroot\\assets\\css\\bootstrap.min.css",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\wwwroot\\assets\\css\\bootstrap.min.css",
+              "RelativeToolTip": "Bus_Management_System\\wwwroot\\assets\\css\\bootstrap.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-03T16:27:15.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T16:29:32.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "GetAllTerminal.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Terminal\\GetAllTerminal.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Terminal\\GetAllTerminal.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Terminal\\GetAllTerminal.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Terminal\\GetAllTerminal.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAHsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T09:54:31.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Terminal\\Update.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Terminal\\Update.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Terminal\\Update.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Terminal\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T09:50:06.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Terminal\\Create.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Terminal\\Create.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Terminal\\Create.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Terminal\\Create.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T12:53:28.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "GetAllCities.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\City\\GetAllCities.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\City\\GetAllCities.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\City\\GetAllCities.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\City\\GetAllCities.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T05:59:47.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "GetAllTravelTrips.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TravelSchedules\\GetAllTravelTrips.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\TravelSchedules\\GetAllTravelTrips.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TravelSchedules\\GetAllTravelTrips.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\TravelSchedules\\GetAllTravelTrips.cshtml",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAALYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T14:03:17.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "City.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\City.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\City.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\City.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\City.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T17:22:30.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\UserManagement\\UserController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\UserManagement\\UserController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\UserManagement\\UserController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\UserManagement\\UserController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T13:06:44.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "TripStopPointsController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\TravelSchedulesManagement\\TripStopPointsController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\TravelSchedulesManagement\\TripStopPointsController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\TravelSchedulesManagement\\TripStopPointsController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\TravelSchedulesManagement\\TripStopPointsController.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAkwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:05:34.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "TicketBookingController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\BookingManagement\\TicketBookingController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\BookingManagement\\TicketBookingController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\BookingManagement\\TicketBookingController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\BookingManagement\\TicketBookingController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T16:10:42.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "ErrorController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\ErrorController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\ErrorController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\ErrorController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\ErrorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:16:32.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "TravelSchedulesController.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\TravelSchedulesManagement\\TravelSchedulesController.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Controllers\\TravelSchedulesManagement\\TravelSchedulesController.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Controllers\\TravelSchedulesManagement\\TravelSchedulesController.cs",
+              "RelativeToolTip": "Bus_Management_System\\Controllers\\TravelSchedulesManagement\\TravelSchedulesController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T13:58:45.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Route.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Route.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\Route.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Route.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\Route.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:22:23.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\City\\Update.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\City\\Update.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\City\\Update.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\City\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T08:21:40.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\City\\Create.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\City\\Create.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\City\\Create.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\City\\Create.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T08:36:59.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "UpdateViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\CityViewModel\\UpdateViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\CityViewModel\\UpdateViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\CityViewModel\\UpdateViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\CityViewModel\\UpdateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T08:55:43.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "CityViewModelcs.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\CityViewModel\\CityViewModelcs.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\CityViewModel\\CityViewModelcs.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\CityViewModel\\CityViewModelcs.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\CityViewModel\\CityViewModelcs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T09:05:44.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Trip.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Trip.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\Trip.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Trip.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\Trip.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T10:24:10.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "GetAllTickets.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TicketBooking\\GetAllTickets.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\TicketBooking\\GetAllTickets.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TicketBooking\\GetAllTickets.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\TicketBooking\\GetAllTickets.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-02T16:14:53.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "TicketsViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TicketsBookingViewModel\\TicketsViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\TicketsBookingViewModel\\TicketsViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TicketsBookingViewModel\\TicketsViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\TicketsBookingViewModel\\TicketsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T16:48:56.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\Booking.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Booking.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\Booking.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA5wB0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T16:51:40.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\User.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\User.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T13:47:37.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "GetAllStopPoints.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TripStopPoints\\GetAllStopPoints.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\TripStopPoints\\GetAllStopPoints.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TripStopPoints\\GetAllStopPoints.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\TripStopPoints\\GetAllStopPoints.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAADsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T09:07:06.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "UsersViewmodel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\UserViewModel\\UsersViewmodel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\UserViewModel\\UsersViewmodel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\UserViewModel\\UsersViewmodel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\UserViewModel\\UsersViewmodel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T13:47:32.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "TripStopPointViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TripViewModel\\TripStopPointViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\TripViewModel\\TripStopPointViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TripViewModel\\TripStopPointViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\TripViewModel\\TripStopPointViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T10:28:15.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "GenerateSeat.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Bus\\GenerateSeat.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Bus\\GenerateSeat.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Bus\\GenerateSeat.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Bus\\GenerateSeat.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwEgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T05:27:46.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "TripBoardingPoint.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TripBoardingPoint.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\TripBoardingPoint.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TripBoardingPoint.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\TripBoardingPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:42:03.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TravelSchedules\\Create.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\TravelSchedules\\Create.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TravelSchedules\\Create.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\TravelSchedules\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T14:05:15.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TripStopPoints\\Create.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\TripStopPoints\\Create.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TripStopPoints\\Create.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\TripStopPoints\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAIBJwC0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T10:24:54.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "Overview.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TravelSchedules\\Overview.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\TravelSchedules\\Overview.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TravelSchedules\\Overview.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\TravelSchedules\\Overview.cshtml",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAgwFkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T17:57:42.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "TripOverViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TripViewModel\\TripOverViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\TripViewModel\\TripOverViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TripViewModel\\TripOverViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\TripViewModel\\TripOverViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T21:31:12.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "Driver.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Driver.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\Driver.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Driver.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\Driver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T10:44:42.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "TripRouteBusDriverViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TripViewModel\\TripRouteBusDriverViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\TripViewModel\\TripRouteBusDriverViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\TripViewModel\\TripRouteBusDriverViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\TripViewModel\\TripRouteBusDriverViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T16:03:03.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "GetAllTravelTrips.cshtml.css",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TravelSchedules\\GetAllTravelTrips.cshtml.css",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\TravelSchedules\\GetAllTravelTrips.cshtml.css",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\TravelSchedules\\GetAllTravelTrips.cshtml.css",
+              "RelativeToolTip": "Bus_Management_System\\Views\\TravelSchedules\\GetAllTravelTrips.cshtml.css",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-14T16:27:08.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Seat.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\Seat.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\Seat.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\Seat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:55:40.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "BusCompany.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusCompany.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\BusCompany.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusCompany.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\BusCompany.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:51:18.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "SeatGeneationViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusManagement\\SeatGeneationViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\BusManagement\\SeatGeneationViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\BusManagement\\SeatGeneationViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\BusManagement\\SeatGeneationViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T05:57:26.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "ResetPasswordViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\AdminViewModel\\ResetPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\AdminViewModel\\ResetPasswordViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\AdminViewModel\\ResetPasswordViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\AdminViewModel\\ResetPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:14:14.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T10:37:23.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "ServerError.cshtml",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Error\\ServerError.cshtml",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Views\\Error\\ServerError.cshtml",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Views\\Error\\ServerError.cshtml",
+              "RelativeToolTip": "Bus_Management_System\\Views\\Error\\ServerError.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAIBZwC4AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T10:40:38.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "AdminViewModel.cs",
+              "DocumentMoniker": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\AdminViewModel\\AdminViewModel.cs",
+              "RelativeDocumentMoniker": "Bus_Management_System\\Models\\AdminViewModel\\AdminViewModel.cs",
+              "ToolTip": "D:\\Personal Folder\\Asp.Net Core MVC projects\\Bus_Management_System\\Bus_Management_System\\Models\\AdminViewModel\\AdminViewModel.cs",
+              "RelativeToolTip": "Bus_Management_System\\Models\\AdminViewModel\\AdminViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T08:59:14.131Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

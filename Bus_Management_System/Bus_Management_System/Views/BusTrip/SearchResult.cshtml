@@ -1,0 +1,585 @@
+﻿@{
+    Layout = "_EasyTripBDLayout";
+}
+
+
+
+
+  
+@*     <!-- ========== SEARCH BAR ========== -->
+<form class="search-barresult" action="#" method="get">
+    <section class="search-sectionresult">
+       
+            <div class="search-inputresult">
+                <i class="fa-solid fa-location-arrow"></i>
+                <select class="search-selectresult" name="from">
+                    <option value="gaibandha" selected>Gaibandha</option>
+                    <option value="dhaka">Dhaka</option>
+                    <option value="bogura">Bogura</option>
+                    <option value="rajshahi">Rajshahi</option>
+                </select>
+            </div>
+            <button class="swap-btn" type="button"><i class="fa-solid fa-right-left"></i></button>
+            <div class="search-inputresult">
+                <i class="fa-solid fa-location-dot"></i>
+                <select class="search-selectresult" name="to">
+                    <option value="dhaka" selected>Dhaka (Mohakhali)</option>
+                    <option value="gaibandha">Gaibandha</option>
+                    <option value="bogura">Bogura</option>
+                    <option value="rajshahi">Rajshahi</option>
+                </select>
+            </div>
+            <div class="date-groupresult">
+                <input type="date" class="date-input" name="date" value="2026-04-07">
+            </div>
+            <button class="search-btn" type="submit">SEARCH</button>
+      
+    </section>
+</form>
+    *@
+
+
+<!-- ========== SEARCH BAR ========== -->
+<form class="search-barresult" action="#" method="get">
+    <section class="search-sectionresult">
+
+        <div class="search-inputresult">
+            <i class="fa-solid fa-location-arrow"></i>
+            <select class="search-selectresult" name="from">
+                <option value="gaibandha" selected>Gaibandha</option>
+                <option value="dhaka">Dhaka</option>
+                <option value="bogura">Bogura</option>
+                <option value="rajshahi">Rajshahi</option>
+            </select>
+        </div>
+
+        <button class="swap-btnresult" type="button">
+            <i class="fa-solid fa-right-left"></i>
+        </button>
+
+        <div class="search-inputresult">
+            <i class="fa-solid fa-location-dot"></i>
+            <select class="search-selectresult" name="to">
+                <option value="dhaka" selected>Dhaka (Mohakhali)</option>
+                <option value="gaibandha">Gaibandha</option>
+                <option value="bogura">Bogura</option>
+                <option value="rajshahi">Rajshahi</option>
+            </select>
+        </div>
+
+        <div class="date-groupresult">
+            <input type="date" class="date-inputresult" name="date" value="2026-04-07">
+        </div>
+
+        <button class="search-btnresult" type="submit">SEARCH</button>
+
+    </section>
+</form>
+
+    <!-- ========== STEPS BAR ========== -->
+    <div class="steps-bar">
+        <div class="step-item">Choose Departing Ticket <i class="fa-solid fa-chevron-right"></i></div>
+        <div class="step-item">Passenger Details <i class="fa-solid fa-chevron-right"></i></div>
+        <div class="step-item">Review &amp; Pay</div>
+    </div>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <div class="main-container">
+        <aside class="filters-sidebar">
+            <h3>Filters <button class="reset-btn" type="button">RESET</button></h3>
+            <div class="filter-group">
+                <span class="filter-label">Bus Type</span>
+                <div class="radio-group">
+                    <label><input type="radio" name="bus_type" value="ac"> AC</label>
+                    <label><input type="radio" name="bus_type" value="non_ac"> Non AC</label>
+                </div>
+            </div>
+            <div class="filter-group">
+                <span class="filter-label">Operator</span>
+                <select class="custom-select" name="operator">
+                    <option selected>Search Operator</option>
+                    <option>Orin Travels</option>
+                    <option>S.R Travels (Pvt) Ltd</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <button class="filter-search-btn" type="button">
+                    <i class="fa-solid fa-magnifying-glass"></i> Search
+                </button>
+            </div>
+        </aside>
+
+        <main>
+
+            <!-- ── Card 1 ── -->
+            <div class="bus-card">
+                <div class="bus-info">
+                    <h4>Orin Travels</h4>
+                    <div class="bus-details">1, Hino, Non AC</div>
+                    <div class="bus-route">
+                        <b>Route:</b> Gaibandha - Palashbari - Gobindaganj - Mokamtola - Bogura - Dhaka (Mohakhali)
+                    </div>
+                </div>
+                <div class="timeline-container">
+                    <div class="time-block">
+                        <span class="time">09:30 PM</span>
+                        <span class="date">Tue, 7 Apr<br>Gaibandha</span>
+                    </div>
+                    <div class="journey-line">
+                        <div class="line"></div>
+                        <div class="journey-info">
+                            <div class="duration">6h 30m</div>
+                            <i class="fa-solid fa-bus bus-icon"></i>
+                        </div>
+                    </div>
+                    <div class="time-block">
+                        <span class="time">04:00 AM</span>
+                        <span class="date">Wed, 8 Apr<br>Dhaka (Mohakhali)</span>
+                    </div>
+                </div>
+                <div class="price-section">
+                    <span class="price">৳700</span>
+                    <div>
+                        <!-- BOOK TICKET opens seat panel -->
+                        <button class="book-btn" type="button" onclick="openSeatPanel()">
+                            BOOK TICKET
+                        </button>
+                        <div class="seats-left">27 Seat(s) Available</div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="action-btns">
+                        <button class="action-btn cancel-trigger" type="button" onclick="openCancelPanel()">
+                            <i class="fa-solid fa-circle-xmark"></i> Cancellation Policy
+                        </button>
+                        <button class="action-btn panel-trigger" type="button" onclick="openTripPanel('boarding')">
+                            <i class="fa-solid fa-map-pin"></i> Boarding Point
+                        </button>
+                        <button class="action-btn panel-trigger" type="button" onclick="openTripPanel('dropping')">
+                            <i class="fa-solid fa-flag-checkered"></i> Dropping Point
+                        </button>
+
+                    </div>
+                    <div class="info-banner">
+                        <span class="info-badge">Info</span>
+                        Departs from Gaibandha on 07 APR at 9:30 PM
+                    </div>
+                </div>
+            </div>
+
+
+        </main>
+    </div>
+
+    <!-- ============================================================
+         SHARED OVERLAY
+    ============================================================ -->
+    <div class="offcanvas-overlay" id="overlay" onclick="closeAll()"></div>
+
+    <!-- ============================================================
+         PANEL 1 — SELECT SEATS
+    ============================================================ -->
+    <aside class="offcanvas-panel" id="seatPanel"
+           role="dialog" aria-modal="true" aria-label="Select Seats">
+
+        <div class="panel-header">
+            <h2>Select Seats</h2>
+            <button class="close-btn" onclick="closeAll()" title="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Tabs -->
+        <nav class="tab-nav">
+            <button class="tab-item active" type="button">
+                <i class="fa-solid fa-chair"></i> Seats
+            </button>
+            <button class="tab-item" type="button">
+                <i class="fa-regular fa-star"></i> Amenities
+            </button>
+            <button class="tab-item" type="button">
+                <i class="fa-regular fa-shield"></i> Policies
+            </button>
+            <button class="tab-item" type="button">
+                <i class="fa-solid fa-location-dot"></i> Trip Details
+            </button>
+        </nav>
+
+        <div class="panel-body">
+
+            <!-- Bus info -->
+            <div class="seat-bus-info">
+                <div class="bus-logo-circle">SR</div>
+                <div class="seat-bus-text">
+                    <h4>S.R Travels (Pvt) Ltd</h4>
+                    <p>ISUZU, Non AC</p>
+                    <p>Coach No. #G-500</p>
+                </div>
+            </div>
+
+            <!-- Journey strip -->
+            <div class="seat-journey">
+                <div class="sj-col">
+                    <span class="sj-label">Departure</span>
+                    <span class="sj-city">Gaibandha</span>
+                    <span class="sj-time">05:00 AM</span>
+                    <span class="sj-date">8th April 2026</span>
+                </div>
+                <div class="sj-arrow">
+                    <div class="sj-dashed"></div>
+                </div>
+                <div class="sj-col right">
+                    <span class="sj-label">Arrival</span>
+                    <span class="sj-city">Dhaka (Mohakhali)</span>
+                    <span class="sj-time">11:00 AM</span>
+                    <span class="sj-date">8th April 2026</span>
+                </div>
+            </div>
+            <p class="sj-warn" style="margin-bottom:20px;">
+                <i class="fa-solid fa-circle-info" style="color:var(--text-muted);"></i>
+                Trip time may delay due to traffic
+            </p>
+
+            <!-- Max seats notice -->
+            <div class="max-seats-notice">
+                Maximum <strong>4 seats</strong> can be selected.
+            </div>
+
+            <!-- Legend -->
+            <div class="seat-legend">
+                <div class="legend-item">
+                    <div class="legend-box"></div> Available
+                </div>
+                <div class="legend-item">
+                    <div class="legend-box sold"></div> Sold
+                </div>
+                <div class="legend-item">
+                    <div class="legend-box selected"></div> Selected
+                </div>
+            </div>
+
+            <!-- Seat Grid -->
+            <div class="seat-grid-wrapper">
+
+                <!-- Row 1 -->
+                <div class="seat-row">
+                    <button class="seat-btn" onclick="toggleSeat(this)">A1</button>
+                    <button class="seat-btn" onclick="toggleSeat(this)">B1</button>
+                    <div class="seat-aisle"></div>
+                    <button class="seat-btn" onclick="toggleSeat(this)">C1</button>
+                    <button class="seat-btn" onclick="toggleSeat(this)">D1</button>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="seat-row">
+                    <button class="seat-btn" onclick="toggleSeat(this)">A2</button>
+                    <button class="seat-btn sold" disabled>B2</button>
+                    <div class="seat-aisle"></div>
+                    <button class="seat-btn" onclick="toggleSeat(this)">C2</button>
+                    <button class="seat-btn" onclick="toggleSeat(this)">D2</button>
+                </div>
+
+                <!-- Row 3 -->
+                <div class="seat-row">
+                    <button class="seat-btn" onclick="toggleSeat(this)">A3</button>
+                    <button class="seat-btn sold" disabled>B3</button>
+                    <div class="seat-aisle"></div>
+                    <button class="seat-btn sold" disabled>C3</button>
+                    <button class="seat-btn" onclick="toggleSeat(this)">D3</button>
+                </div>
+
+                <!-- Row 4 -->
+                <div class="seat-row">
+                    <button class="seat-btn" onclick="toggleSeat(this)">A4</button>
+                    <button class="seat-btn" onclick="toggleSeat(this)">B4</button>
+                    <div class="seat-aisle"></div>
+                    <button class="seat-btn" onclick="toggleSeat(this)">C4</button>
+                    <button class="seat-btn sold" disabled>D4</button>
+                </div>
+
+                <!-- Row 5 -->
+                <div class="seat-row">
+                    <button class="seat-btn" onclick="toggleSeat(this)">A5</button>
+                    <button class="seat-btn" onclick="toggleSeat(this)">B5</button>
+                    <div class="seat-aisle"></div>
+                    <button class="seat-btn sold" disabled>C5</button>
+                    <button class="seat-btn" onclick="toggleSeat(this)">D5</button>
+                </div>
+
+                <!-- Row 6 -->
+                <div class="seat-row">
+                    <button class="seat-btn sold" disabled>A6</button>
+                    <button class="seat-btn" onclick="toggleSeat(this)">B6</button>
+                    <div class="seat-aisle"></div>
+                    <button class="seat-btn" onclick="toggleSeat(this)">C6</button>
+                    <button class="seat-btn" onclick="toggleSeat(this)">D6</button>
+                </div>
+
+                <!-- Row 7 -->
+                <div class="seat-row">
+                    <button class="seat-btn" onclick="toggleSeat(this)">A7</button>
+                    <button class="seat-btn" onclick="toggleSeat(this)">B7</button>
+                    <div class="seat-aisle"></div>
+                    <button class="seat-btn" onclick="toggleSeat(this)">C7</button>
+                    <button class="seat-btn sold" disabled>D7</button>
+                </div>
+
+                <!-- Row 8 -->
+                <div class="seat-row">
+                    <button class="seat-btn" onclick="toggleSeat(this)">A8</button>
+                    <button class="seat-btn sold" disabled>B8</button>
+                    <div class="seat-aisle"></div>
+                    <button class="seat-btn" onclick="toggleSeat(this)">C8</button>
+                    <button class="seat-btn" onclick="toggleSeat(this)">D8</button>
+                </div>
+
+            </div><!-- /seat-grid-wrapper -->
+        </div><!-- /panel-body -->
+        <!-- Sticky Footer -->
+        <div class="seat-panel-footer">
+            <div class="footer-summary">
+                <span class="selected-count" id="selectedCount">0 ticket(s) selected</span>
+                <span class="selected-price" id="selectedPrice">৳0</span>
+            </div>
+            <button class="continue-btn" id="continueBtn" disabled type="button">
+                CONTINUE
+            </button>
+        </div>
+
+    </aside>
+
+    <!-- ============================================================
+         PANEL 2 — TRIP DETAILS (Boarding / Dropping)
+    ============================================================ -->
+    <aside class="offcanvas-panel" id="tripPanel"
+           role="dialog" aria-modal="true" aria-label="Trip Details">
+        <div class="panel-header">
+            <h2>Trip Details</h2>
+            <button class="close-btn" onclick="closeAll()" title="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <nav class="tab-nav">
+            <button class="tab-item" type="button"><i class="fa-solid fa-chair"></i> Seats</button>
+            <button class="tab-item" type="button"><i class="fa-regular fa-star"></i> Amenities</button>
+            <button class="tab-item" type="button"><i class="fa-regular fa-shield"></i> Policies</button>
+            <button class="tab-item active" type="button"><i class="fa-solid fa-location-dot"></i> Trip Details</button>
+        </nav>
+        <div class="panel-body">
+            <h3 class="section-title">Trip Details</h3>
+            <div class="toggle-group">
+                <button class="toggle-btn active" id="boardingBtn" type="button" onclick="switchTab('boarding')">Boarding</button>
+                <button class="toggle-btn" id="droppingBtn" type="button" onclick="switchTab('dropping')">Dropping</button>
+            </div>
+
+            <div class="stop-content active" id="boardingContent">
+                <div class="stop-row">
+                    <div class="stop-time"><span class="lbl">Starts at</span><span class="st">05:00 AM</span><span class="sd">8th April 2026</span></div>
+                    <div class="stop-dot-col"><div class="stop-dot"></div><div class="stop-connector"></div></div>
+                    <div class="stop-info"><div class="stop-name">Gaibandha Bus Terminal</div><div class="stop-sub">Gaibandha Counter</div></div>
+                </div>
+                <div class="stop-row">
+                    <div class="stop-time"><span class="lbl">Starts at</span><span class="st">05:30 AM</span><span class="sd">8th April 2026</span></div>
+                    <div class="stop-dot-col"><div class="stop-dot"></div><div class="stop-connector"></div></div>
+                    <div class="stop-info"><div class="stop-name">Gaibanda Bus Point</div><div class="stop-sub">Gaibandha Bus Terminal</div></div>
+                </div>
+                <div class="stop-row">
+                    <div class="stop-time"><span class="lbl">Starts at</span><span class="st">06:00 AM</span><span class="sd">8th April 2026</span></div>
+                    <div class="stop-dot-col"><div class="stop-dot"></div></div>
+                    <div class="stop-info"><div class="stop-name">Palashbari Counter</div><div class="stop-sub">Palashbari Bus Stand</div></div>
+                </div>
+            </div>
+
+            <div class="stop-content" id="droppingContent">
+                <div class="stop-row">
+                    <div class="stop-time"><span class="lbl">Arrives at</span><span class="st">11:30 PM</span><span class="sd">8th April 2026</span></div>
+                    <div class="stop-dot-col"><div class="stop-dot"></div><div class="stop-connector"></div></div>
+                    <div class="stop-info"><div class="stop-name">Dhaka (Mohakhali)</div><div class="stop-sub">Mohakhali Bus Terminal</div></div>
+                </div>
+                <div class="stop-row">
+                    <div class="stop-time"><span class="lbl">Arrives at</span><span class="st">12:00 AM</span><span class="sd">9th April 2026</span></div>
+                    <div class="stop-dot-col"><div class="stop-dot"></div><div class="stop-connector"></div></div>
+                    <div class="stop-info"><div class="stop-name">Dhaka (Gabtoli)</div><div class="stop-sub">Gabtoli Bus Stand</div></div>
+                </div>
+                <div class="stop-row">
+                    <div class="stop-time"><span class="lbl">Arrives at</span><span class="st">12:30 AM</span><span class="sd">9th April 2026</span></div>
+                    <div class="stop-dot-col"><div class="stop-dot"></div></div>
+                    <div class="stop-info"><div class="stop-name">Dhaka (Sayedabad)</div><div class="stop-sub">Sayedabad Bus Terminal</div></div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- ============================================================
+         PANEL 3 — CANCELLATION POLICY
+    ============================================================ -->
+    <aside class="offcanvas-panel" id="cancelPanel"
+           role="dialog" aria-modal="true" aria-label="Cancellation Policy">
+        <div class="panel-header">
+            <h2>Cancellation Policy</h2>
+            <button class="close-btn" onclick="closeAll()" title="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <nav class="tab-nav">
+            <button class="tab-item" type="button"><i class="fa-solid fa-chair"></i> Seats</button>
+            <button class="tab-item" type="button"><i class="fa-regular fa-star"></i> Amenities</button>
+            <button class="tab-item active" type="button"><i class="fa-regular fa-shield"></i> Policies</button>
+            <button class="tab-item" type="button"><i class="fa-solid fa-location-dot"></i> Trip Details</button>
+        </nav>
+        <div class="panel-body">
+            <h3 class="section-title">Cancellation Policy</h3>
+            <div class="cancel-notice">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <p>Cancellation charges are applied based on how far in advance you cancel before the scheduled departure. <strong>Please read the policy carefully before booking.</strong></p>
+            </div>
+            <table class="policy-table">
+                <thead>
+                    <tr>
+                        <th>Time Before Departure</th>
+                        <th>Cancellation Charge</th>
+                        <th>Refund Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><i class="fa-solid fa-clock" style="color:var(--primary-green);margin-right:8px;"></i>More than 24 hours</td>
+                        <td><strong>0%</strong> of ticket price</td>
+                        <td><span class="refund-badge full"><i class="fa-solid fa-circle-check"></i> Full Refund</span></td>
+                    </tr>
+                    <tr>
+                        <td><i class="fa-solid fa-clock" style="color:var(--orange);margin-right:8px;"></i>12 – 24 hours</td>
+                        <td><strong>25%</strong> of ticket price</td>
+                        <td><span class="refund-badge partial"><i class="fa-solid fa-circle-half-stroke"></i> 75% Refund</span></td>
+                    </tr>
+                    <tr>
+                        <td><i class="fa-solid fa-clock" style="color:#f59e0b;margin-right:8px;"></i>6 – 12 hours</td>
+                        <td><strong>50%</strong> of ticket price</td>
+                        <td><span class="refund-badge partial"><i class="fa-solid fa-circle-half-stroke"></i> 50% Refund</span></td>
+                    </tr>
+                    <tr>
+                        <td><i class="fa-solid fa-clock" style="color:var(--red);margin-right:8px;"></i>Less than 6 hours</td>
+                        <td><strong>100%</strong> of ticket price</td>
+                        <td><span class="refund-badge none"><i class="fa-solid fa-circle-xmark"></i> No Refund</span></td>
+                    </tr>
+                    <tr>
+                        <td><i class="fa-solid fa-ban" style="color:var(--red);margin-right:8px;"></i>After departure</td>
+                        <td><strong>100%</strong> of ticket price</td>
+                        <td><span class="refund-badge none"><i class="fa-solid fa-circle-xmark"></i> No Refund</span></td>
+                    </tr>
+                </tbody>
+            </table>
+            <h3 class="section-title">Important Notes</h3>
+            <div class="policy-notes">
+                <div class="policy-note note-info"><i class="fa-solid fa-circle-info"></i><p>Refunds are processed within <strong>5–7 business days</strong> to the original payment method.</p></div>
+                <div class="policy-note note-warn"><i class="fa-solid fa-triangle-exclamation"></i><p><strong>Service charges and convenience fees</strong> are non-refundable regardless of when the ticket is cancelled.</p></div>
+                <div class="policy-note note-warn"><i class="fa-solid fa-calendar-xmark"></i><p>In case of <strong>bus cancellation by the operator</strong>, a full refund will be issued automatically within 3 business days.</p></div>
+                <div class="policy-note note-danger"><i class="fa-solid fa-circle-xmark"></i><p><strong>Tickets cannot be transferred</strong> to another passenger or another journey date after booking.</p></div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- ============================================================
+         JS
+    ============================================================ */-->
+    <script>
+        const overlay     = document.getElementById('overlay');
+        const seatPanel   = document.getElementById('seatPanel');
+        const tripPanel   = document.getElementById('tripPanel');
+        const cancelPanel = document.getElementById('cancelPanel');
+
+        const TICKET_PRICE = 650;
+        const MAX_SEATS    = 4;
+        let selectedSeats  = [];
+
+        /* ── Open Seat Panel ── */
+        function openSeatPanel(){
+          closeAll(false);
+          overlay.classList.add('open');
+          seatPanel.classList.add('open');
+          document.body.style.overflow = 'hidden';
+        }
+
+        /* ── Open Trip Details ── */
+        function openTripPanel(tab){
+          closeAll(false);
+          overlay.classList.add('open');
+          tripPanel.classList.add('open');
+          document.body.style.overflow = 'hidden';
+          switchTab(tab);
+        }
+
+        /* ── Open Cancellation Policy ── */
+        function openCancelPanel(){
+          closeAll(false);
+          overlay.classList.add('open');
+          cancelPanel.classList.add('open');
+          document.body.style.overflow = 'hidden';
+        }
+
+        /* ── Close all panels ── */
+        function closeAll(restoreScroll = true){
+          overlay.classList.remove('open');
+          seatPanel.classList.remove('open');
+          tripPanel.classList.remove('open');
+          cancelPanel.classList.remove('open');
+          if(restoreScroll) document.body.style.overflow = '';
+        }
+
+        /* ── Toggle seat selection ── */
+        function toggleSeat(btn){
+          const seatId = btn.textContent.trim();
+
+          if(btn.classList.contains('selected')){
+            /* Deselect */
+            btn.classList.remove('selected');
+            selectedSeats = selectedSeats.filter(s => s !== seatId);
+          } else {
+            /* Check max */
+            if(selectedSeats.length >= MAX_SEATS){
+              btn.style.animation = 'shake .3s ease';
+              setTimeout(() => btn.style.animation = '', 300);
+              return;
+            }
+            btn.classList.add('selected');
+            selectedSeats.push(seatId);
+          }
+
+          updateFooter();
+        }
+
+        /* ── Update footer count + price ── */
+        function updateFooter(){
+          const count    = selectedSeats.length;
+          const total    = count * TICKET_PRICE;
+          const countEl  = document.getElementById('selectedCount');
+          const priceEl  = document.getElementById('selectedPrice');
+          const contBtn  = document.getElementById('continueBtn');
+
+          countEl.textContent = `${count} ticket(s) selected`;
+          priceEl.textContent = `৳${total.toLocaleString()}`;
+          contBtn.disabled    = count === 0;
+        }
+
+        /* ── Switch Boarding / Dropping tabs ── */
+        function switchTab(tab){
+          const bBtn = document.getElementById('boardingBtn');
+          const dBtn = document.getElementById('droppingBtn');
+          const bCon = document.getElementById('boardingContent');
+          const dCon = document.getElementById('droppingContent');
+
+          if(tab === 'boarding'){
+            bBtn.classList.add('active');    dBtn.classList.remove('active');
+            bCon.classList.add('active');    dCon.classList.remove('active');
+          } else {
+            dBtn.classList.add('active');    bBtn.classList.remove('active');
+            dCon.classList.add('active');    bCon.classList.remove('active');
+          }
+        }
+
+        /* ── Escape key ── */
+        document.addEventListener('keydown', e => {
+          if(e.key === 'Escape') closeAll();
+        });
+    </script>
+

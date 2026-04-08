@@ -1,0 +1,108 @@
+﻿
+@{
+    Layout = "_EasyTripBDLayout";
+}
+
+<!-- Hero & Search Box -->
+<section class="hero">
+    <div class="search-container">
+
+        <form action="@Url.Action("SearchResult","BusTrip")" method="get">
+        <div class="search-row">
+          
+     <!-- From Field (Select) -->
+            <div class="input-group">
+             
+                    
+               
+
+                <label for="from">From</label>
+                <div class="field-content">
+                    <i class="fa-solid fa-location-arrow"></i>
+
+                    <select id="from" name="from" class="select-field">
+                        <option value="" selected disabled>Select From</option>
+                        <option value="A">A</option>
+                        <option value="B">B</option>
+                        <option value="C">C</option>
+                    </select>
+                </div>
+            </div>
+           
+            <!-- To Field (Select) -->
+            <div class="input-group">
+                <label for="to">To</label>
+                <div class="field-content">
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <select id="to" name="to" class="select-field">
+                        <option value="" selected disabled>Select To</option>
+                        <option value="A">A</option>
+                        <option value="B">B</option>
+                        <option value="C">C</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Date Field -->
+            <div class="input-group date-picker">
+                <div style="display: flex; justify-content: space-between; width: 100%;">
+                    <label>Journey Date</label>
+                    
+                </div>
+                <div class="field-content">
+                    <input type="text" placeholder="Pick a date" onfocus="(this.type='date')">
+                </div>
+            </div>
+
+            <!-- Search Button -->
+            <button class="search-btn">SEARCH</button>
+             
+               
+        </div>
+        </form>
+    </div>
+</section>
+
+<!-- Green Notice Banner -->
+<section class="notice-banner">
+    <div class="notice-content">
+        <div class="party-popper">🎉</div>
+        <div class="notice-text">
+            <h3>Welcome to a Smarter EasyTripBD Login!</h3>
+            <p>If you're an existing user, just reset your password once to continue.</p>
+            <p>Now access <strong>Bus</strong> and with a EasyTripBD account. Easy and secure!</p>
+        </div>
+    </div>
+    <button class="reset-btn">Reset Password</button>
+</section>
+
+<!-- Your Recent Searches -->
+<section class="recent-section">
+    <h2>Your Recent Searches</h2>
+
+    <div class="cards-grid">
+        <!-- Card 1 -->
+        <div class="recent-card">
+            <div class="icon-box">
+                <i class="fa-regular fa-copy"></i>
+            </div>
+            <div class="route-text">Gaibandha → Dhaka (Mohakhali)</div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="recent-card">
+            <div class="icon-box">
+                <i class="fa-regular fa-copy"></i>
+            </div>
+            <div class="route-text">Bogura → Dhaka (Mohakhali)</div>
+        </div>
+
+        <!-- Card 3 (Empty/Search) -->
+        <div class="recent-card empty-card">
+            <div class="search-icon-circle">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+    </div>
+</section>

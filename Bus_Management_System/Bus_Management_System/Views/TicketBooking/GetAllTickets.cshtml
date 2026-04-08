@@ -1,0 +1,144 @@
+﻿@using X.PagedList.Mvc.Core;
+@using X.PagedList;
+@model IPagedList<Bus_Management_System.Models.TicketsBookingViewModel.TicketsViewModel>
+
+
+
+@{
+    Layout = "_AdminLayout";
+}
+
+<!-- Start Content -->
+<div class="content pb-0">
+
+
+
+    <!-- Page Header -->
+    <div>
+        <div>
+            <h4 class="mb-1">
+                Total Active Tickets
+                <span class="badge badge-soft-primary ms-2">@ViewBag.ActiveTickets</span>
+            </h4>
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0 p-0">
+                    <li class="breadcrumb-item"><a href="#">Home</a></li>
+                    <li class="breadcrumb-item active">GetAllTickets</li>
+                </ol>
+            </nav>
+        </div>
+
+        <!-- Card -->
+        <div class="card border-0 rounded-0">
+            <div class="card-header d-flex align-items-center justify-content-between gap-2 flex-wrap">
+
+                <div class="input-icon input-icon-start position-relative">
+                    <span class="input-icon-addon text-dark">
+                        <i class="ti ti-search"></i>
+                    </span>
+                    <input type="text" class="form-control" placeholder="Search">
+                </div>
+
+              
+            </div>
+
+            <!-- Table Header -->
+            <div style="text-align:end; margin:20px;">
+                <div class="dropdown">
+                    <a href="#" class="dropdown-toggle btn btn-outline-light px-2 shadow" data-bs-toggle="dropdown">
+                        <i class="ti ti-sort-ascending-2 me-2"></i>Sort By
+                    </a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="#">Recently Viewed</a>
+                        <a class="dropdown-item" href="#">Recently Added</a>
+                        <a class="dropdown-item" href="#">Ascending</a>
+                        <a class="dropdown-item" href="#">Descending</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table -->
+            <table class="table">
+                <thead class="table-light">
+                    <tr>
+                        <th>#</th>
+                        <th>User</th>
+                        <th>Phone</th>
+                        <th>Bus</th>
+                        <th>From</th>
+                        <th>To</th>
+                        <th>Travel Date</th>
+                        <th>Seat</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        @* <th>Action</th> *@
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <!-- Sample Row -->
+                    @if (Model!=null)
+                    {
+                        foreach(var ticket in Model)
+                        {
+                            <tr>
+                                <td>@ticket.BookingId</td>
+                                <td>@ticket.FullName</td>
+                                <td>@ticket.UserPhone</td>
+                                <td>@ticket.BusNumber</td>
+                                <td>@ticket.From</td>
+                                <td>@ticket.To</td>
+                                <td>@ticket.TravelDate</td>
+                                <td>@ticket.Seats</td>
+                                <td>৳@ticket.TotalAmount</td>
+
+                                <td><span class="badge bg-success">@ticket.Status</span></td>
+                                @* <td>
+                            <div class="dropdown">
+                                <a href="#" class="btn btn-xs btn-outline-light" data-bs-toggle="dropdown">
+                                    <i class="ti ti-dots-vertical"></i>
+                                </a>
+                                <div class="dropdown-menu">
+                                    <a class="dropdown-item" href="#">Edit</a>
+                                    <a class="dropdown-item" href="#">View</a>
+                                    <a class="dropdown-item" href="#">Boarding Point</a>
+                                </div>
+                            </div>
+                        </td> *@
+                            </tr>
+                        }
+                    }
+                   
+
+                  
+
+                </tbody>
+            </table>
+
+        </div>
+
+        <!-- Pagination -->
+        <div class="d-flex justify-content-center mt-4">
+
+
+            @Html.PagedListPager(
+            Model,
+            page => Url.Action("GetAllTravelTrips", new { page }),
+                        new PagedListRenderOptions
+                        {
+                            LinkToPreviousPageFormat = "«",
+                            LinkToNextPageFormat = "»",
+
+                            UlElementClasses = new[] { "pagination", "custom-pagination" },
+                            LiElementClasses = new[] { "page-item" },
+                            PageClasses = new[] { "page-link" }
+                        }
+                        )
+
+        </div>
+
+    </div>
+</div>
+<!-- End Content -->

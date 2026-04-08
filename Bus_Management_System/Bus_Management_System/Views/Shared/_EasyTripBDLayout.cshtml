@@ -1,0 +1,61 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shohoz - Clone</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="~/assets/css/site.css" asp-append-version="true">
+    <link rel="stylesheet" href="~/Bus_Management_System.styles.css" asp-append-version="true">
+   
+</head>
+
+<body>
+
+ <!-- Header Navigation -->
+    <header class="header">
+        <div class="logo">EasyTrip<span class="at-symbol">BD</span></div>
+
+        <nav class="nav-links">
+            <a href="#" class="nav-item active">
+                <i class="fa-solid fa-bus"></i> Bus
+            </a>
+
+        </nav>
+
+        <div class="header-right">
+          
+
+            <a href="#" class="login-link">Login</a>
+
+            <!-- New Account Dropdown -->
+            <div class="account-dropdown">
+                <div class="account-trigger">
+                    <i class="fa-solid fa-circle-user fa-lg"></i>
+                    <span class="account-name">Account</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+                <div class="dropdown-menu">
+                    <a href="#"><i class="fa-solid fa-user"></i> My Profile</a>
+                    <a href="#"><i class="fa-solid fa-ticket"></i> My Bookings</a>
+                    <a href="#"><i class="fa-solid fa-wallet"></i> Wallet</a>
+                    <a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+                    <hr>
+                    <a href="#" class="logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+                </div>
+            </div>
+        </div>
+    </header>
+  
+        @RenderBody()
+    
+   
+   </body>
+</html>
